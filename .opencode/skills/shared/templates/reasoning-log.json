@@ -1,0 +1,56 @@
+{
+  "cycle_key": "{YYYYMMDD}_{HHMMSS}_{topic_slug}",
+  "reasoning_entries": [
+    {
+      "phase": "planning",
+      "timestamp": "{ISO8601}",
+      "thought": "Initial analysis of the query. What am I trying to find? What approach should I take?",
+      "decision": "What action was decided based on this thought",
+      "models_considered": ["What other approaches were considered"],
+      "alternatives_rejected": ["Why alternatives were not chosen"]
+    },
+    {
+      "phase": "collection",
+      "timestamp": "{ISO8601}",
+      "thought": "Analysis of search results. What did I find? What is the key finding?",
+      "decision": "What next search or action was decided",
+      "next_action": "Description of next action to take"
+    },
+    {
+      "phase": "processing",
+      "timestamp": "{ISO8601}",
+      "thought": "Processing and organizing collected data. What patterns do I see?",
+      "decision": "How to structure or categorize findings"
+    },
+    {
+      "phase": "analysis",
+      "timestamp": "{ISO8601}",
+      "thought": "Cross-referencing findings and assessing reliability. What is the confidence level?",
+      "confidence_current": 0-100,
+      "confidence_breakdown": {
+        "verification": 0-100,
+        "freshness": 0-100,
+        "diversity": 0-100
+      },
+      "gaps_remaining": ["What information is still missing"]
+    },
+    {
+      "phase": "dissemination",
+      "timestamp": "{ISO8601}",
+      "thought": "Preparing the report. What are the key findings to present?",
+      "decision": "How to structure the final report"
+    },
+    {
+      "phase": "iteration_decision",
+      "timestamp": "{ISO8601}",
+      "thought": "Evaluating whether to continue or stop. What is the current confidence vs threshold?",
+      "confidence_current": 0-100,
+      "goal_threshold": 0-100,
+      "cycles_completed": 0,
+      "max_cycles": 0,
+      "decision": "continue|stop_complete|stop_partial",
+      "reason": "confidence_threshold_met|confidence_below_threshold|max_cycles_reached|cycle_limit_reached"
+    }
+  ],
+  "notes": "Add any additional reasoning, context, or observations here"
+}

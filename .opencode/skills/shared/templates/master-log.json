@@ -1,0 +1,39 @@
+{
+  "investigation_id": "uuid",
+  "investigation_name": "Human readable investigation name",
+  "investigation_slug": "investigation_slug",
+  "created_at": "{ISO8601}",
+  "last_updated": "{ISO8601}",
+  "run_mode": "goal_based|cycle_based",
+  "goal_threshold": 70,
+  "max_cycles": 5,
+  "fixed_cycles": null,
+  "status": "in_progress|complete|partial",
+  "cycles": [
+    {
+      "cycle_number": 1,
+      "cycle_key": "20260305_143022_topic_slug",
+      "topic": "Topic for this cycle",
+      "topic_slug": "topic_slug",
+      "signal": "optional_signal",
+      "timestamp": "{ISO8601}",
+      "phases_completed": ["planning", "collection", "processing", "analysis", "dissemination"],
+      "status": "in_progress|complete|partial",
+      "confidence_score": 78,
+      "confidence_breakdown": {
+        "verification": 80,
+        "freshness": 85,
+        "diversity": 70
+      },
+      "decision": "continue|stop_complete|stop_partial",
+      "reason": "confidence_threshold_met|confidence_below_threshold|max_cycles_reached|cycle_limit_reached",
+      "evidence_path": "evidence/20260305_143022_topic_slug/",
+      "report_path": "reports/20260305_143022_topic_slug/cycle_1_report.md",
+      "reasoning_path": "evidence/20260305_143022_topic_slug/_meta/reasoning.json",
+      "execution_trace_path": "evidence/20260305_143022_topic_slug/_meta/execution-trace.json"
+    }
+  ],
+  "final_status": "pending|complete|partial",
+  "final_confidence": null,
+  "summary": "Brief summary of final findings"
+}

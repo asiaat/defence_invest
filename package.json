@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "puppeteer": "^24.39.1",
+    "screenshot-desktop": "^1.15.3"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^24.39.0"
+  }
+}

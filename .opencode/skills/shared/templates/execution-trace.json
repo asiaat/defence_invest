@@ -1,0 +1,39 @@
+{
+  "execution_id": "uuid",
+  "cycle_key": "{YYYYMMDD}_{HHMMSS}_{topic_slug}",
+  "investigation_name": "Human-readable investigation name",
+  "started_at": "{ISO8601}",
+  "completed_at": null,
+  "total_duration_ms": null,
+  "run_mode": "goal_based|cycle_based",
+  "goal_threshold": 70,
+  "fixed_cycles": null,
+  "max_cycles": 5,
+  "tools_executed": [
+    {
+      "tool": "tool_name",
+      "subagent": true,
+      "invoked_at": "{ISO8601}",
+      "completed_at": null,
+      "duration_ms": null,
+      "query": "search query or action description",
+      "engine": "duckduckgo|newsapi|gdelt|...",
+      "results_count": 0,
+      "status": "success|error|timeout",
+      "error_message": null,
+      "evidence_path": "websearch/parsed/filename.json",
+      "parent_tool": null
+    }
+  ],
+  "decisions_logged": [
+    {
+      "timestamp": "{ISO8601}",
+      "decision": "Description of decision made",
+      "reasoning": "Why this decision was made",
+      "phase": "planning|collection|processing|analysis|dissemination|iteration"
+    }
+  ],
+  "phases_completed": [],
+  "confidence_at_completion": null,
+  "final_status": "in_progress|complete|partial|max_cycles|cycle_limit"
+}

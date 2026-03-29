@@ -1,0 +1,21 @@
+{
+  "cycle_id": "uuid",
+  "cycle_key": "{YYYYMMDD}_{HHMMSS}_{topic_slug}",
+  "topic": "Human readable topic name",
+  "topic_slug": "topic_slug_for_filenames",
+  "signal": "optional_signal_name",
+  "goal": "What this investigation cycle aims to achieve",
+  "run_mode": "goal_based|cycle_based",
+  "goal_threshold": 70,
+  "max_cycles": 5,
+  "fixed_cycles": null,
+  "created_at": "{ISO8601}",
+  "parent_cycle": null,
+  "parameters": {
+    "date_range": "optional date range for the query",
+    "location": "optional location filter",
+    "focus": ["aspect1", "aspect2"],
+    "custom": {}
+  },
+  "query_original": "The original user query that started this investigation"
+}

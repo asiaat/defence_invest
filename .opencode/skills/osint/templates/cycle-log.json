@@ -1,0 +1,10 @@
+{
+  "investigation_id": "",
+  "target": "",
+  "goal": "",
+  "created_at": "",
+  "cycles": [],
+  "final_status": "in_progress",
+  "goal_threshold": 70,
+  "max_cycles": 5
+}
